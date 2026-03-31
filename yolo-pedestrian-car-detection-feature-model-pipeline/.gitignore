@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (large files)
+outputs/weights/*.pt
+runs/
+
+# Pretrained base weights (downloaded automatically)
+yolov8n.pt
+yolo26n.pt
+
+# FiftyOne cache
+fiftyone/
+
+# Dataset images (regenerated via scripts/download_dataset.py)
+dataset/
+
+# Task files (internal)
+COPILOT_TASK.md
+ANTIGRAVITY_TASK.md
+WORKFLOW.md
